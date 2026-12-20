@@ -1,0 +1,50 @@
+{
+  "accuracy": 98.26,
+  "spam_precision": 91.58,
+  "spam_recall": 96.67,
+  "spam_f1": 94.05,
+  "dataset_size": 3169,
+  "dataset_spam_count": 452,
+  "dataset_safe_count": 2717,
+  "test_set_size": 634,
+  "confusion_matrix": {
+    "true_spam": 87,
+    "true_safe": 536,
+    "missed_spam": 3,
+    "false_spam": 8
+  },
+  "dataset_spam_words": [
+    {
+      "word": "click",
+      "count": 226
+    },
+    {
+      "word": "free",
+      "count": 219
+    },
+    {
+      "word": "list",
+      "count": 212
+    },
+    {
+      "word": "information",
+      "count": 182
+    },
+    {
+      "word": "new",
+      "count": 150
+    },
+    {
+      "word": "receive",
+      "count": 139
+    },
+    {
+      "word": "wish",
+      "count": 133
+    },
+    {
+      "word": "removed",
+      "count": 126
+    }
+  ]
+}
